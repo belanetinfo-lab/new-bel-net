@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEW BELA NET | Cyber Cafe</title>
+
+<style>
+body{
+    margin:0;
+    font-family: 'Segoe UI', Arial;
+    background:#eef2f5;
+}
+header{
+    background:linear-gradient(135deg,#0b5ed7,#084298);
+    color:white;
+    text-align:center;
+    padding:40px 10px;
+}
+section{
+    padding:20px;
+    max-width:1000px;
+    margin:auto;
+}
+.card{
+    background:white;
+    border-radius:10px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+h2{
+    color:#0b5ed7;
+    border-bottom:2px solid #eee;
+    padding-bottom:5px;
+}
+ul{
+    padding-left:20px;
+}
+ul li{
+    margin-bottom:6px;
+}
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* WhatsApp Button */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    color:white;
+    padding:12px 18px;
+    border-radius:30px;
+    font-size:16px;
+    text-decoration:none;
+    box-shadow:0 5px 10px rgba(0,0,0,0.3);
+}
+.whatsapp:hover{
+    background:#1ebe5d;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NEW BELA NET</h1>
+    <p>संपूर्ण साइबर कैफे सेवाएँ एक ही स्थान पर</p>
+</header>
+
+<section>
+
+<div class="card">
+    <h2>हमारे बारे में</h2>
+    <p>
+        NEW BELA NET एक विश्वसनीय साइबर कैफे है जहाँ सभी प्रकार के
+        ऑनलाइन फॉर्म, सरकारी सेवाएँ, प्रिंटिंग और डिजिटल कार्य
+        सुविधा के साथ किए जाते हैं।
+    </p>
+</div>
+
+<div class="card">
+    <h2>हमारी सेवाएँ</h2>
+    <ul>
+        <li>सभी प्रकार के ऑनलाइन फॉर्म</li>
+        <li>सरकारी / प्राइवेट नौकरी आवेदन</li>
+        <li>रेलवे व बस टिकट बुकिंग</li>
+        <li>आधार कार्ड सेवाएँ</li>
+        <li>पैन कार्ड आवेदन</li>
+        <li>बैंकिंग व CSC कार्य</li>
+        <li>प्रिंट, स्कैन, ज़ेरॉक्स</li>
+        <li>पासपोर्ट साइज फोटो</li>
+        <li>ऑनलाइन परीक्षा फॉर्म</li>
+        <li>बिल भुगतान व रिचार्ज</li>
+    </ul>
+</div>
+
+<div class="card">
+    <h2>पता</h2>
+    <p>
+        Singhiya Khurd Chowk,<br>
+        Samastipur, Bihar – 848113
+    </p>
+</div>
+
+<div class="card">
+    <h2>संपर्क करें</h2>
+    <p>
+        📞 8207798104<br>
+        📞 9709735103
+    </p>
+</div>
+
+</section>
+
+<footer>
+    © 2025 NEW BELA NET | All Rights Reserved
+</footer>
+
+<!-- WhatsApp Button -->
+<a class="whatsapp" 
+href="https://wa.me/918207798104" 
+target="_blank">
+💬 WhatsApp
+</a>
+
+</body>
+</html>
